@@ -1,1 +1,10 @@
-nul
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Claude Code
+.claude/
+.claude-*
