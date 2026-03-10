@@ -9,3 +9,5 @@ out/
 .claude/
 .claude-*
 /nul
+
+*/target/*
